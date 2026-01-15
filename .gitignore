@@ -1,0 +1,12 @@
+public/
+node_modules/
+*.log
+.env
+.DS_Store
+build/
+dist/
+*.pyc
+__pycache__/
+.pytest_cache/
+.coverage
+htmlcov/
